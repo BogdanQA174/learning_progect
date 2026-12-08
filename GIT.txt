@@ -1,0 +1,76 @@
+git - Global Information Tracker
+VCS - Version Control System
+
+
+git --version
+
+git config --global user.name "Иван Иванов"
+git config --global user.email "ivanich@gmail.com"
+
+git config --list
+git config user.name
+git config user.email
+git config --global user.name
+git config --global user.email
+
+git init
+
+git add название_файла_1 название_файла_2 ...
+git add .
+git commit
+git commit -m "..."
+
+git log
+git log --oneline
+git log --graph
+git log --stat
+git show хеш_коммита
+git diff
+git diff --staged
+git diff хеш_коммита хеш_коммита
+git restore название_файла
+git restore --staged название_файла
+
+git clone ссылка_на_репо
+git clone ссылка_на_репо .
+git remote
+git remote -v
+git remote add origin ссылка_на_репо
+
+git push
+git pull
+git fetch
+
+git branch
+git branch название_ветки
+git switch название_ветки
+git switch -c название_ветки
+git branch -d название_ветки
+git branch -D название_ветки
+git branch -m текущее_название_ветки новое_название_ветки
+
+git checkout хеш_коммита
+git switch -
+
+git merge название_ветки
+
+git push --set-upstream origin название_ветки
+
+git revert хеш_коммита
+
+HEAD
+HEAD~1 (или HEAD^1)
+HEAD~2
+...
+git reset HEAD~число (или хеш_коммита)
+git reset --soft HEAD~число
+git reset --hard HEAD~число
+
+git push --force
+git push --force-with-lease
+
+git reflog
+
+git commit --amend
+git commit --amend -m "..."
+git commit --amend --no-edit
